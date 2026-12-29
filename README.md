@@ -15,8 +15,8 @@
 | **Android 包名** | `com.wowo.dinomath` |
 | **最新版本号** | `v1.2.0`（`versionCode: 3`） |
 | **安装包大小** | `27,911,595` 字节（约 `26.62 MB`） |
-| **SHA-256 校验值** | `a1ddafd890e9e0afda9a1b62631610e4dac8ca290dece0cd271ee10458af1e4b` |
-| **发布时间（UTC）** | `2026-12-29T08:42:11Z` |
+| **SHA-256 校验值** | `a8cf03259d8447213252e656afc2538d432b9da76b384bfc205ce48cec231eb1` |
+| **发布时间（UTC）** | `2026-12-29T08:44:47Z` |
 | **直接下载地址** | [`wowo-dinomath-v1.2.0-release.apk`](https://raw.githubusercontent.com/jiem88/wowo-math-releases/release-assets/wowo-dinomath-v1.2.0-release.apk) |
 
 ### 本次更新说明
