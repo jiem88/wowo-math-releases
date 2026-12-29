@@ -1,14 +1,14 @@
 {
   "appId": "com.wowo.dinomath",
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/jiem88/wowo-math-releases/release-assets/wowo-dinomath-v1.1.0-release.apk",
-  "sha256": "afbbecef0e5373a93c8b1552a04216e1417332ab262c2835e7fe60891bab8063",
-  "apkSize": 27443963,
-  "publishedAt": "2026-12-29T07:36:17Z",
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/jiem88/wowo-math-releases/release-assets/wowo-dinomath-v1.2.0-release.apk",
+  "sha256": "a1ddafd890e9e0afda9a1b62631610e4dac8ca290dece0cd271ee10458af1e4b",
+  "apkSize": 27911595,
+  "publishedAt": "2026-12-29T08:42:11Z",
   "releaseNotes": [
-    "新增应用内“关于与检查更新”功能，支持一键检查新版本、实时下载进度展示与无损覆盖安装",
-    "首页顶栏新增版本号入口，联网启动时后台静默检测新版并亮小红点提醒（离线做题零干扰）",
-    "内置安装包 SHA-256 与包签名架构双重校验，升级 100% 保留星星、恐龙伙伴、勋章与打卡存档"
+    "新增“太空补给站”节日与 11.21 专属生日离线惊喜礼盒，断网启动也能准时收到霸王龙小宝的节日祝福",
+    "支持云端免升级动态空投星星、免充能恐龙蛋、恐龙饼干与酷炫装扮奖励",
+    "礼物恐龙蛋满能量免做题即拆即孵（不占每日孵化上限），全程严守做题零弹窗干扰"
   ]
 }
