@@ -3,9 +3,9 @@
   "versionCode": 2,
   "versionName": "1.1.0",
   "apkUrl": "https://raw.githubusercontent.com/jiem88/wowo-math-releases/release-assets/wowo-dinomath-v1.1.0-release.apk",
-  "sha256": "87779498f1ffd5179bb54dc5eac3e23e8c468104736296598aeb367801761625",
+  "sha256": "afbbecef0e5373a93c8b1552a04216e1417332ab262c2835e7fe60891bab8063",
   "apkSize": 27443963,
-  "publishedAt": "2026-12-29T07:32:32Z",
+  "publishedAt": "2026-12-29T07:36:17Z",
   "releaseNotes": [
     "新增应用内“关于与检查更新”功能，支持一键检查新版本、实时下载进度展示与无损覆盖安装",
     "首页顶栏新增版本号入口，联网启动时后台静默检测新版并亮小红点提醒（离线做题零干扰）",
