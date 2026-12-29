@@ -13,15 +13,17 @@
 | :--- | :--- |
 | **应用名称** | `恐龙火箭算术营` |
 | **Android 包名** | `com.wowo.dinomath` |
-| **最新版本号** | `v1.0`（`versionCode: 1`） |
-| **安装包大小** | `27,427,458` 字节（约 `26.16 MB`） |
-| **SHA-256 校验值** | `fe17b94080ab22db53e13ddc9ba4aa390af36d056f8c3cb366966c4d9f6af4d5` |
-| **发布时间（UTC）** | `2026-12-29T04:20:00Z` |
-| **直接下载地址** | [`wowo-dinomath-v1.0-release.apk`](https://raw.githubusercontent.com/jiem88/wowo-math-releases/release-assets/wowo-dinomath-v1.0-release.apk) |
+| **最新版本号** | `v1.1.0`（`versionCode: 2`） |
+| **安装包大小** | `27,443,963` 字节（约 `26.17 MB`） |
+| **SHA-256 校验值** | `87779498f1ffd5179bb54dc5eac3e23e8c468104736296598aeb367801761625` |
+| **发布时间（UTC）** | `2026-12-29T07:32:32Z` |
+| **直接下载地址** | [`wowo-dinomath-v1.1.0-release.apk`](https://raw.githubusercontent.com/jiem88/wowo-math-releases/release-assets/wowo-dinomath-v1.1.0-release.apk) |
 
 ### 本次更新说明
 
-- v1.0 纯离线基线版本（内置 258 条离线普通话语音与希沃 W3S 横屏沉浸全屏适配）
+- 新增应用内“关于与检查更新”功能，支持一键检查新版本、实时下载进度展示与无损覆盖安装
+- 首页顶栏新增版本号入口，联网启动时后台静默检测新版并亮小红点提醒（离线做题零干扰）
+- 内置安装包 SHA-256 与包签名架构双重校验，升级 100% 保留星星、恐龙伙伴、勋章与打卡存档
 
 ---
 
